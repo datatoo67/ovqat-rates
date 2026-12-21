@@ -1,9 +1,9 @@
 {
   "source": "CBA",
-  "sourceUrl": "https://cbar.az/currencies/18.12.2026.xml",
-  "requestedDate": "18.12.2026",
-  "effectiveDate": "2026-12-18",
-  "fetchedAt": "2026-12-18T05:26:31.507Z",
-  "sha256": "66eb3ad278b22a44504507dfe46dbece374d30f069cfea2453ea3d5bfda54454",
+  "sourceUrl": "https://cbar.az/currencies/21.12.2026.xml",
+  "requestedDate": "21.12.2026",
+  "effectiveDate": "2026-12-21",
+  "fetchedAt": "2026-12-21T10:38:38.550Z",
+  "sha256": "8d70fa1a92ba5fd7ad0b0f12570af512476befbb33a5abbce97acecfcfd29aa2",
   "currencies": 42
 }
